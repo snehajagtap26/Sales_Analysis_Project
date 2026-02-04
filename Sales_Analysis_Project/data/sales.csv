@@ -1,0 +1,11 @@
+OrderID,Date,Region,Product,Category,Quantity,Price
+101,2023-01-05,East,Laptop,Electronics,1,55000
+102,2023-01-07,West,Chair,Furniture,2,3500
+103,2023-02-02,North,Pen,Stationery,10,50
+104,2023-02-15,South,Mobile,Electronics,1,30000
+105,2023-03-10,East,Table,Furniture,1,12000
+106,2023-03-25,West,Tablet,Electronics,1,20000
+107,2023-04-05,North,Notebook,Stationery,5,300
+108,2023-04-20,South,Laptop,Electronics,1,60000
+109,2023-05-10,East,Printer,Electronics,1,18000
+110,2023-05-28,West,Sofa,Furniture,1,40000

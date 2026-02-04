@@ -1,0 +1,9 @@
+Total Revenue: 244000
+Average Order Value: 24400.0
+
+Top Regions:
+Region
+South    90000
+East     85000
+West     67000
+North     2000
